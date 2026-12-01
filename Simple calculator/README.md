@@ -1,4 +1,4 @@
-\# This project is my first and simple project in c++ 
+# This project is my first and simple project in c++ 
 
 
 
